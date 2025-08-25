@@ -1,0 +1,79 @@
+.pln {
+  color: #4d4e53;
+}
+
+/* string content */
+.str {
+  color: #7ec699;
+}
+
+/* a keyword */
+.kwd {
+  color: #cc99cd;
+}
+
+/* a comment */
+.com {
+  color: #999;
+}
+
+/* a type name */
+.typ {
+  color: #8da6ce;
+}
+
+/* a literal value */
+.lit {
+  color: #f08d49;
+}
+
+/* punctuation */
+.pun {
+  color: #4d4e53;
+}
+
+/* lisp open bracket */
+.opn {
+  color: #000000;
+}
+
+/* lisp close bracket */
+.clo {
+  color: #000000;
+}
+
+/* a markup tag name */
+.tag {
+  color: #8da6ce;
+}
+
+/* a markup attribute name */
+.atn {
+  color: #f08d49;
+}
+
+/* a markup attribute value */
+.atv {
+  color: #4d4e53;
+}
+
+/* a declaration */
+.dec {
+  color: #ef5050;
+}
+
+/* a variable name */
+.var {
+  color: #c82829;
+}
+
+/* a function name */
+.fun {
+  color: #4271ae;
+}
+
+/* Specify class=linenums on a pre to get line numbering */
+ol.linenums {
+  margin-top: 0;
+  margin-bottom: 0;
+}
